@@ -68,7 +68,7 @@ def cross_trainer_data():
             for k, v in row.items():
                 # todo have something smarter... e.g. allow pandas to infer the type??
                 mapper = mappers.get(k, maybe(float))
-                d[k] = mapper(v)  # type: ignore[operator]
+                d[k] = mapper(v)
             yield d
         except Exception as e:
             # todo add parsing context
